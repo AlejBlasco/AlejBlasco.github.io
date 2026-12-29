@@ -36,7 +36,7 @@
       if(still.matches){dot.style.display='none'}else if(svg.clientWidth){
         dot.style.display='';
         var p=path.getPointAtLength((now%9000)/9000*len);
-        dot.style.left=(p.x/1440*100)+'%'; dot.style.top=(30+p.y)+'px';
+        dot.style.left=(p.x/1440*100)+'%'; dot.style.top=(30+p.y*svg.getBoundingClientRect().height/240)+'px';
       }
       requestAnimationFrame(move);
     })(0);
